@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.joblib
+*.pkl
+data/raw/*.csv
+data/processed/*.csv
